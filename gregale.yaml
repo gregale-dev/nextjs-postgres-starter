@@ -1,0 +1,15 @@
+hosting:
+  health: /healthz
+
+release:
+  command: node scripts/migrate.mjs
+
+databases:
+  - database: nextjs-starter-db
+    env: DATABASE_URL
+    access: read_write
+    create:
+      postgres_major: 17
+  - database: nextjs-starter-db
+    env: MIGRATION_DATABASE_URL
+    access: migration

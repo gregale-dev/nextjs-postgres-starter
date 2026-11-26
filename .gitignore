@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.env
+.env.*
+*.secrets
+.gregale/*
+!.gregale/env.json
+
+# Gregale local project context
+.gregale/
