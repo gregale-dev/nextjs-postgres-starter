@@ -1,5 +1,7 @@
 # Next.js 16 + Postgres Starter (Scale to Zero)
 
+[![Deploy on Gregale](https://gregale.dev/deploy-badge.svg)](https://gregale.dev/deploy?repo=https://github.com/gregale-dev/nextjs-postgres-starter)
+
 A Next.js 16 App Router starter configured with `output: 'standalone'`,
 pre-traffic PostgreSQL 17 migrations, and `/healthz` separation for
 [Gregale](https://gregale.dev/docs/deploy-nextjs):
