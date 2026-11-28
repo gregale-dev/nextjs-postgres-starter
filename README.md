@@ -42,6 +42,13 @@ gregale deploy --name my-nextjs-app --size small
 gregale app update my-nextjs-app --no-require-authn
 ```
 
+## Guides
+
+On [gregale.dev](https://gregale.dev):
+
+- [Host Next.js 16 and PostgreSQL outside Vercel without DevOps](https://gregale.dev/articles/host-nextjs-postgres-outside-vercel)
+- [Managed Postgres pricing compared: Neon, Supabase, Render, Railway, Fly.io, Heroku, DigitalOcean](https://gregale.dev/articles/managed-postgres-pricing-compared)
+
 ## License
 
 MIT — see [LICENSE](./LICENSE).
